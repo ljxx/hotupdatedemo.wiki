@@ -1,10 +1,14 @@
 Welcome to the hotupdatedemo wiki!
 一、Tinker热修复基本配置流程，已验证通过；
+
+
 （1）、在build.gradle中引入类库；
     //可选，用于生成application类
     provided('com.tencent.tinker:tinker-android-anno:1.7.7')
     //tinker的核心库
     compile('com.tencent.tinker:tinker-android-lib:1.7.7')
+
+
 （2）、创建SimpleTinkerInApplicationLike类并继承ApplicationLike；
    @DefaultLifeCycle(
         application = ".SimpleTinkerInApplication",
@@ -12,6 +16,8 @@ Welcome to the hotupdatedemo wiki!
         loadVerifyFlag = false
    )
 （3）、配置Androidmaifest.xml文件
+
+
   <application
         android:name=".SimpleTinkerInApplication">
     <meta-data
@@ -24,6 +30,8 @@ Welcome to the hotupdatedemo wiki!
 
 二、生成补丁文件：
  备注待完善
+
+
 三、测试：
  备注待完善
 
