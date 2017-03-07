@@ -40,7 +40,10 @@ Welcome to the hotupdatedemo wiki!
 参考：
    1、http://mp.weixin.qq.com/s/WHYA4aTWIHcd8CQ95StwDg
    2、http://blog.csdn.net/chenrenxiang/article/details/54962624
+   3、http://blog.csdn.net/u011200604/article/details/60588543
 
+
+  
 有待验证的问题： 
   1、签名之后，生成补丁文件，然后打360加固包，是否可以；
   2、详细的思路和原理分析；
