@@ -15,6 +15,8 @@ Welcome to the hotupdatedemo wiki!
         flags = ShareConstants.TINKER_ENABLE_ALL,
         loadVerifyFlag = false
    )
+
+
 （3）、配置Androidmaifest.xml文件
 
 
