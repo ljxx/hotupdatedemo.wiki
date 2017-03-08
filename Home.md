@@ -46,4 +46,5 @@ Welcome to the hotupdatedemo wiki!
   
 有待验证的问题： 
   1、签名之后，生成补丁文件，然后打360加固包，是否可以；
+     验证了一下，360加固后，打的补丁文件，布局文件中button的值改变了，但是MainActivity中的TextView的值没有改变；
   2、详细的思路和原理分析；
